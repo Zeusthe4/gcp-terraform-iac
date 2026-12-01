@@ -100,9 +100,15 @@ resource "google_compute_address" "vm_static_ip" {
 ```
 
 ## Screenshots
-![terraform plan output](screenshots/terraform-plan.png)
-![Resource in GCP console](screenshots/console-verification.png)
-[Supporting Screenshot 1](https://github.com/user-attachments/assets/59abf28b-d844-4d40-b70d-81dd9aaabc3a")
+[Screenshot 1](https://github.com/user-attachments/assets/79613d2e-7892-48f8-9668-58cd67939661)
+
+[Screenshot 2](https://github.com/user-attachments/assets/8f8976c6-9280-4b11-8e3f-32d60a9ff0b0)
+
+[Screenshot 3](https://github.com/user-attachments/assets/3ef648bb-bb11-4534-914a-4ece103ec049)
+
+[Screenshot 4](https://github.com/user-attachments/assets/f8d86881-7854-4d87-a8fb-b20665f102d6)
+
+[Screenshot 5](https://github.com/user-attachments/assets/7ac8c77f-6435-49df-a2bd-12e1bba73eaf)
 
 
 ## Key Takeaways
@@ -110,11 +116,6 @@ resource "google_compute_address" "vm_static_ip" {
 - `plan` before `apply` makes changes predictable and reviewable
 - Infrastructure defined in code is repeatable, version-controllable, and easier to audit
 - It is interesting that braces in the wrong place can totally distort the entire Terraform configuration; being very careful is mandatory!
-
-## Next Steps
-- Use variables and outputs to make configurations reusable
-- Configure a remote backend (Cloud Storage) for state management
-- Build modules and deploy a multi-resource environment
 
 ## References
 - [Terraform Google Provider documentation](https://registry.terraform.io/providers/hashicorp/google/latest/docs)
